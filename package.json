@@ -1,0 +1,18 @@
+{
+  "name": "what-if-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.0",
+    "three": "0.188.0"
+  }
+}

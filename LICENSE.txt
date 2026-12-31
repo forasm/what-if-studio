@@ -1,0 +1,16 @@
+What If Studio
+
+You may download, install and modify this studio to make your own videos.
+You may publish, share, sell and monetize the videos you make with it.
+You may keep using your copy after the original download closes.
+
+Do not sell, sublicense, redistribute, re-upload or publish the studio,
+its source, or its assets as a kit, separately or in a modified version.
+This restriction does not apply to your finished videos.
+
+Third-party software keeps its own licenses. Three.js and esbuild use
+the MIT License. Playwright Core uses the Apache License 2.0. Their notices
+are included in the installed packages. Browsers and FFmpeg are installed
+separately and remain subject to their respective licenses.
+
+The studio is provided as is, without warranty.

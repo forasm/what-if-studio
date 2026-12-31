@@ -1,0 +1,10 @@
+node_modules/
+pics/
+films/
+index.html
+*.wav
+*.mp4
+*.log
+.env*
+.DS_Store
+Thumbs.db
